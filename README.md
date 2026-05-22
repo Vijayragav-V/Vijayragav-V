@@ -2,4 +2,4 @@
 
 ## 🌟 About Me 
 
-I am a junior in high school who's intrerested in coding and technology. Check out my repositories to see some of my work!
+I am a freshman at OSU majoring in computer science and engineering. Check out my repositories to see some of my work!

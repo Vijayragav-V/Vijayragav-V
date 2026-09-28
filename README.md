@@ -1,5 +1,3 @@
-# Hello 👋 I'm Vijay Varadarajan
+# hi, im vijay
 
-## 🌟 About Me 
-
-I am a freshman at OSU majoring in computer science and engineering. Check out my repositories to see some of my work!
+i build things to solve problems. learn more about me here --> vijayrv.vercel.app
